@@ -1,0 +1,14 @@
+dimension,pattern,percentile_threshold,concept_size
+Effort,Higher intensity,0.08,4861
+Effort,Lower intensity,0.07,4255
+Consistency,Uniform,0.10,6076
+Consistency,First half,0.09,5469
+Consistency,Second half,0.09,5469
+Regularity,Higher peaks,0.07,4255
+Regularity,Lower peaks,0.08,4861
+Proactivity,Anticipated,0.06,3646
+Proactivity,Delayed,0.07,4255
+Control,Higher intensity,0.08,4861
+Control,Lower intensity,0.08,4861
+Assessment,Higher intensity,0.06,3646
+Assessment,Lower intensity,0.07,4255
